@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>محمد منير حباس | مطور واجهات</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+ 
+</head>
+<body>
+
+  <nav id="navbar">
+    <div class="logo">
+      <i class="fas fa-code"></i> MH
+    </div>
+    <div class="nav-links">
+      <a href="#about"><i class="fas fa-user-astronaut"></i> من أنا</a>
+      <a href="#skills"><i class="fas fa-cogs"></i> المهارات</a>
+      <a href="#learn"><i class="fas fa-video"></i> مصادر التعلم</a>
+      <a href="#contact"><i class="fas fa-paper-plane"></i> تواصل</a>
+    </div>
+    <div class="menu-btn" onclick="openMenu()">
+      <i class="fas fa-bars"></i>
+    </div>
+  </nav>
+
+  
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about" onclick="closeMenu()"><i class="fas fa-user-astronaut"></i> من أنا</a>
+    <a href="#skills" onclick="closeMenu()"><i class="fas fa-cogs"></i> المهارات</a>
+    <a href="#learn" onclick="closeMenu()"><i class="fas fa-video"></i> مصادر التعلم</a>
+    <a href="#contact" onclick="closeMenu()"><i class="fas fa-paper-plane"></i> تواصل</a>
+  </div>
+
+  <section class="hero" id="about">
+    <img src="me.jpg" alt="صورة محمد منير">
+    <div class="hero-text">
+      <h1>محمد <span>منير حباس</span></h1>
+      <p><i class="fas fa-graduation-cap"></i> طالب هندسة برمجيات • شغوف ببناء تجارب رقمية مميزة</p>
+      <p><i class="fas fa-map-marker-alt"></i> الزاوية - الصابرية، ليبيا</p>
+      <p><i class="fas fa-laptop-code"></i> أطور مواقع حديثة تجمع بين الأداء العالي والجماليات.</p>
+      <p><i class="fas fa-calendar-alt"></i> العمر: 19 سنة</p>
+      <p><i class="fas fa-university"></i> كلية تقنية المعلومات - جوددائم</p>
+      <br>
+      <a class="btn" href="https://maps.app.goo.gl/gsTHNPCjmNksRrjT8" target="_blank">
+        <i class="fas fa-external-link-alt"></i> زيارة موقع الكلية
+      </a>
+    </div>
+  </section>
+
+
+  <section id="skills">
+    <h2 class="section-title"><i class="fas fa-microchip"></i> المهارات</h2>
+    <div class="cards">
+      <div class="card">
+        <h3><i class="fas fa-check-circle"></i> أتقنها</h3>
+        <ul>
+          <li><i class="fab fa-html5"></i> HTML5</li>
+          <li><i class="fab fa-css3-alt"></i> CSS3 / Flex / Grid</li>
+          <li><i class="fab fa-js"></i> JavaScript (ES6+)</li>
+          <li><i class="fas fa-code"></i> C++</li>
+          <li><i class="fas fa-palette"></i> تصميم واجهات UI/UX</li>
+          <li><i class="fas fa-mobile-alt"></i> Responsive Design</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3><i class="fas fa-chalkboard-user"></i> أتعلمها حالياً</h3>
+        <ul>
+          <li><i class="fab fa-laravel"></i> Laravel</li>
+          <li><i class="fab fa-react"></i> React.js</li>
+          <li><i class="fab fa-node-js"></i> Node.js</li>
+          <li><i class="fas fa-shield-alt"></i> Cyber Security</li>
+          <li><i class="fas fa-plug"></i> APIs & REST</li>
+          <li><i class="fas fa-database"></i> Database Design</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3><i class="fas fa-bullseye"></i> أهدافي</h3>
+        <ul>
+          <li><i class="fas fa-chart-line"></i> براند شخصي قوي</li>
+          <li><i class="fas fa-globe"></i> العمل الحر عبر الإنترنت</li>
+          <li><i class="fas fa-rocket"></i> مشاريع احترافية</li>
+          <li><i class="fas fa-brain"></i> تعلم الذكاء الاصطناعي</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="learn">
+    <h2 class="section-title"><i class="fas fa-play-circle"></i> مصادر التعلم</h2>
+    <div class="videos">
+      <div class="video-wrapper">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/rULLqZhsn5w?si=x1ZEKqqbAz4YLY94" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+      <div class="video-wrapper">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/cvNTgKw8VlY?si=i1Jq3iDhp1LTtE6u" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+      <div class="video-wrapper">
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/h1mNPEjva8U?si=mH-6Ccz_EIjMbf-P" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="contact">
+    <h2 class="section-title"><i class="fas fa-address-card"></i> تواصل معي</h2>
+    <div class="contact-links">
+      <a href="HTTPS://www.facebook.com/mhmd.hbas.hbas.431650"><i class="fab fa-facebook-f"></i> Facebook</a>
+      <a href="https://github.com/mohammed-happas"><i class="fab fa-github"></i> GitHub</a>
+      <a href="https://wa.me/218920732755"><i class="fa-brands fa-whatsapp"></i>Whatsapp</a>
+    
+    </div>
+  </section>
+
+  
+  <footer>
+    <i class="fas fa-laptop-code"></i> تم تصميم هذا الموقع بواسطة 
+    <span>محمد منير حباس</span> © 2026
+  </footer>
+
+  <script>
+    const mobileMenu = document.getElementById("mobileMenu");
+    function openMenu(){
+      mobileMenu.classList.toggle("active");
+    }
+    function closeMenu(){
+      mobileMenu.classList.remove("active");
+    }
+
+  
+    window.addEventListener('scroll', function() {
+      const navbar = document.getElementById('navbar');
+      if (window.scrollY > 50) {
+        navbar.classList.add('scrolled');
+      } else {
+        navbar.classList.remove('scrolled');
+      }
+    });
+
+  
+    document.querySelectorAll('.mobile-menu a').forEach(link => {
+      link.addEventListener('click', closeMenu);
+    });
+
+  
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        const targetId = this.getAttribute('href');
+        if(targetId === "#") return;
+        const targetElement = document.querySelector(targetId);
+        if(targetElement) {
+          e.preventDefault();
+          targetElement.scrollIntoView({ behavior: 'smooth' });
+          closeMenu();
+        }
+      });
+    });
+  </script>
+</body>
+</html>
